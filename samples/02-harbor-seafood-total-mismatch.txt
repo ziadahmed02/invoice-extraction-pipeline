@@ -1,0 +1,9 @@
+VENDOR: Harbor Seafood Co
+INVOICE: HS-7781
+DATE: 2026-12-21
+CURRENCY: USD
+ITEM: Atlantic salmon fillet per lb | qty 40 | unit 9.25 | amount 370.00
+ITEM: Shrimp 16/20 per lb | qty 25 | unit 8.40 | amount 210.00
+SUBTOTAL: 580.00
+TAX: 46.40
+TOTAL: 656.40

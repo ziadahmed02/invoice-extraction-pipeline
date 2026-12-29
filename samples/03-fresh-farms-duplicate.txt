@@ -1,0 +1,10 @@
+VENDOR: Fresh Farms Wholesale
+INVOICE: FF-1042
+DATE: 2026-12-20
+CURRENCY: USD
+ITEM: Roma tomatoes 40lb case | qty 10 | unit 32.50 | amount 325.00
+ITEM: Yellow onions 50lb sack | qty 6 | unit 21.00 | amount 126.00
+ITEM: Russet potatoes 50lb sack | qty 8 | unit 18.75 | amount 150.00
+SUBTOTAL: 601.00
+TAX: 0.00
+TOTAL: 601.00

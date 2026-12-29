@@ -1,0 +1,9 @@
+VENDOR: Spice Route Imports
+INVOICE: SR-0927
+DATE: 2026-12-22
+CURRENCY: USD
+ITEM: Basmati rice 20lb | qty 15 | unit 24.00 | amount 360.00
+ITEM: Olive oil 3L tin | qty 12 | unit 31.50 | amount 378.00
+SUBTOTAL: 738.00
+TAX: 59.04
+TOTAL: 797.04
