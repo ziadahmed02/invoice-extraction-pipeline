@@ -1,0 +1,2 @@
+# No runtime dependencies — standard library only.
+# A production LLM extractor would add its provider SDK here.
